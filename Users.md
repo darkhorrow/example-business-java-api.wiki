@@ -10,18 +10,25 @@ An user´s representation in JSON may look like below:
         {
             "id": 1,
             "username": "user",
-            "password": "$2y$12$D60xEptjzpebptOYTrKMPetO/.f0IKABOXRAxfiVH/mvCjtvZ1fca",
+            "password": null,
             "role": "USER",
             "token": null
         },
         {
             "id": 51,
             "username": "admin",
-            "password": "$2y$12$P/Q2wezFN6XbCUIgixbO4OXmkzSAKLwWRsqFN7vQ/vN3gmrKKCKma",
+            "password": null,
             "role": "ADMIN",
             "token": null
         }
     ]
+
+---
+**NOTE**
+
+In all GET methods, the password and token should appear as *null*. The token is only received as a result of login.
+
+---
 
 A *@JSONBackReference* is used in the items attribute of the User to avoid a recursive JSON representation.
 
