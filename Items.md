@@ -48,7 +48,7 @@ An item´s representation in JSON may look like beelow:
 
 The API expose the following endpoints to manipulate items:
 
-- [```diff + GET ```] [Path: /items] [Accesible by: USER, ADMIN] 
+- [GET] [Path: /items] [Accesible by: USER, ADMIN] 
     - Returns a Iterable<ItemDTO>, representing all the items existing in the database.
 - [GET] [Path: /items/cheapest] [Accesible by: USER, ADMIN] 
     - Returns a Iterable<ItemDTO>, representing the cheapest items per supplier existing in the database.
@@ -65,3 +65,8 @@ The API expose the following endpoints to manipulate items:
 
 - [DELETE] [Path: /items] [Accesible by: ADMIN] 
     - Removes the item present in the request body.
+
+```diff
+# GET
+- DELETE
+```
