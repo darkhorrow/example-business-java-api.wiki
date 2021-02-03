@@ -53,9 +53,14 @@ The API expose the following endpoints to manipulate items:
 - [GET] [Path: /items/{code}] [Accesible by: USER, ADMIN] Returs the ItemDTO whose code matches the code passed as path variable.
 
 
+
 - [POST] [Path: /items] [Accesible by: USER, ADMIN] Saves the ItemDTO present in the request body.
+
+
 
 - [PUT] [Path: /items/{code}] [Accesible by: USER, ADMIN] Updates the item in the database with the code passed as path variable, applying the changes stated in the ItemDTO present in the request body.
 - [PUT] [Path: /items/deactivate/{code}] [Accesible by: USER, ADMIN] Updates the item in the database with the code passed as path variable, changin its state to DISCONTINUED and creating a Deactivation Reason, that must be present in the request body.
+
+
 
 - [DELETE] [Path: /items] [Accesible by: ADMIN] Removes the item present in the request body.
