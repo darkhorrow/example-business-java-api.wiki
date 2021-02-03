@@ -55,7 +55,7 @@ The API expose the following endpoints to manipulate items:
 - [GET] [Path: /items/{code}] [Accesible by: USER, ADMIN] 
     - Returs the ItemDTO whose code matches the code passed as path variable.
 
-- [POST] [Path: /items] [Accesible by: USER, ADMIN] 
+- [![#FF00FF](https://placehold.it/10/0000FF/000000?text=+) POST] [Path: /items] [Accesible by: USER, ADMIN] 
     - Saves the ItemDTO present in the request body.
 
 - [![#0000FF](https://placehold.it/10/0000FF/000000?text=+) PUT] [Path: /items/{code}] [Accesible by: USER, ADMIN] 
