@@ -77,3 +77,38 @@ The API expose the following endpoints to manipulate items:
 
 - [![#FF0000](https://placehold.it/10/FF0000/000000?text=+) DELETE] [Path: /items] [Accessible by: ADMIN]
     - Removes the item present in the request body.
+
+# Errors
+
+- Error 400 BAD REQUEST - The item to save is missing.
+  - It is thrown when the request body does not present a JSON object when trying to save an item.
+
+
+
+- Error 400 BAD REQUEST - An item must have a valid price.
+  - It is thrown when the price attribute is <= 0, null or not a number at all.
+
+
+
+- Error 400 BAD REQUEST - An item must have a valid code.
+  - It is thrown when the code attribute is null.
+
+
+- Error 400 BAD REQUEST - An item must have a non-empty description.
+  - It is thrown when the description attribute is null or empty ("" string is empty).
+
+
+- Error 403 FORBIDDEN - This action cannot be done with the current user.
+  - It is thrown when either the AuthenticationFacade or the UserRepository cannot retrieve the user when saving a new item or updating a existing one.
+
+
+- Error 409 CONFLICT - The item 'Item_Code' has DISCONTINUED state, it cannot be modified.
+  - It is thrown when a non-administrator user tries to update a DISCONTINUED item.
+
+
+- Error 409 CONFLICT - Invalid item, 'Item_Code' already exists.
+  - It is thrown when a new item is trying to be created with the code of an existing one.
+
+
+- Error 404 NOT FOUND - The item 'Item_Code' does not exist.
+  - It is thrown when trying to retrieve a item with a non-existing code.
