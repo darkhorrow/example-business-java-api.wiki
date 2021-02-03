@@ -1,0 +1,1 @@
+The Item entity is the more complex across the API. [[docs/uml_diagram_drawio.svg]]
