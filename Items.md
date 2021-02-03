@@ -63,5 +63,5 @@ The API expose the following endpoints to manipulate items:
 - [PUT] [Path: /items/deactivate/{code}] [Accesible by: USER, ADMIN] 
     - Updates the item in the database with the code passed as path variable, changin its state to DISCONTINUED and creating a Deactivation Reason, that must be present in the request body.
 
-- [DELETE ![#FF0000](https://placehold.it/15/FF0000/000000?text=+)] [Path: /items] [Accesible by: ADMIN] 
+- [![#FF0000](https://placehold.it/15/FF0000/000000?text=+)DELETE] [Path: /items] [Accesible by: ADMIN] 
     - Removes the item present in the request body.
