@@ -58,9 +58,9 @@ The API expose the following endpoints to manipulate items:
 - [POST] [Path: /items] [Accesible by: USER, ADMIN] 
     - Saves the ItemDTO present in the request body.
 
-- [PUT] [Path: /items/{code}] [Accesible by: USER, ADMIN] 
+- [![#0000FF](https://placehold.it/10/0000FF/000000?text=+) PUT] [Path: /items/{code}] [Accesible by: USER, ADMIN] 
     - Updates the item in the database with the code passed as path variable, applying the changes stated in the ItemDTO present in the request body.
-- [PUT] [Path: /items/deactivate/{code}] [Accesible by: USER, ADMIN] 
+- [![#0000FF](https://placehold.it/10/0000FF/000000?text=+) PUT] [Path: /items/deactivate/{code}] [Accesible by: USER, ADMIN] 
     - Updates the item in the database with the code passed as path variable, changin its state to DISCONTINUED and creating a Deactivation Reason, that must be present in the request body.
 
 - [![#FF0000](https://placehold.it/10/FF0000/000000?text=+) DELETE] [Path: /items] [Accesible by: ADMIN] 
