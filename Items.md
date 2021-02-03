@@ -48,11 +48,11 @@ An item´s representation in JSON may look like beelow:
 
 The API expose the following endpoints to manipulate items:
 
-- [GET] [Path: /items] [Accesible by: USER, ADMIN] 
+- [![#d1d1d1](https://placehold.it/10/d1d1d1/000000?text=+) GET] [Path: /items] [Accesible by: USER, ADMIN] 
     - Returns a Iterable<ItemDTO>, representing all the items existing in the database.
-- [GET] [Path: /items/cheapest] [Accesible by: USER, ADMIN] 
+- [![#d1d1d1](https://placehold.it/10/d1d1d1/000000?text=+) GET] [Path: /items/cheapest] [Accesible by: USER, ADMIN] 
     - Returns a Iterable<ItemDTO>, representing the cheapest items per supplier existing in the database.
-- [GET] [Path: /items/{code}] [Accesible by: USER, ADMIN] 
+- [![#d1d1d1](https://placehold.it/10/d1d1d1/000000?text=+) GET] [Path: /items/{code}] [Accesible by: USER, ADMIN] 
     - Returs the ItemDTO whose code matches the code passed as path variable.
 
 - [![#ffc400](https://placehold.it/10/ffc400/000000?text=+) POST] [Path: /items] [Accesible by: USER, ADMIN] 
