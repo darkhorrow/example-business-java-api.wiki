@@ -1,1 +1,1 @@
-The Item entity is the more complex across the API. [[../docs/uml_diagram_drawio.svg]]
+The Item entity is the more complex across the API. [[https://raw.githubusercontent.com/darkhorrow/example-business-java-api/8c510e2c3dfc5c345a89a3e5ac4527d5a149f23a/docs/uml_diagram_drawio.svg]]
