@@ -24,7 +24,7 @@ A *@JSONBackReference* is used in the item attribute of the DeactivationReason t
 
 The API expose the following endpoints to manipulate items:
 
-- [**![#d1d1d1](https://placehold.it/10/d1d1d1/000000?text=+) GET**] [**Path: /price-reductions**] [**Accessible by: ADMIN**]
+- [**![#d1d1d1](https://placehold.it/10/d1d1d1/000000?text=+) GET**] [**Path: /deactivations**] [**Accessible by: ADMIN**]
     - Returns a Iterable<DeactivationReasonDTO>, representing all the deactivations existing in the database.
 
 # Errors
