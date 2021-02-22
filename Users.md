@@ -87,3 +87,6 @@ The API expose the following endpoints to manipulate items:
 
 - **Error 409 CONFLICT - Invalid username, 'Username_1' already exists.**
   - It is thrown when a new user is trying to be created with the username of an existing one.
+
+- **Error 409 CONFLICT - At least a single admin must exist in the system.**
+  - It is thrown when a user is trying to be deleted and it is the last existing admin.
